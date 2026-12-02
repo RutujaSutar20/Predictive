@@ -2,13 +2,13 @@
 
 **COMPANY**: CODTECH IT SOLUTIONS
 
-**NAME**: Avishkar Vidhate
+**NAME**: Sutar Rutuja
 
-**INTERN ID**: CITS68
+**INTERN ID**: CMUW8MTF02
 
 **DOMAIN**: DATA ANALYTICS
 
-**DURATION**: 6 WEEKS
+**DURATION**: 4 WEEKS
 
 **MENTOR**: NEELA SANTOSH KUMAR
 
@@ -271,7 +271,7 @@ The project highlights how data-driven approaches can support educational perfor
 
 ## 👨‍💻 Author
 
-**Avishkar Vidhate**
+**Sutar Rutuja**
 
 Data Analytics Intern
 
